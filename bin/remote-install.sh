@@ -5,10 +5,10 @@
 #
 # ACHTUNG: Das Path-Repository ist canonical und hat Vorrang vor Packagist.
 # Solange es eingetragen ist, laesst sich die Instanz NICHT auf eine
-# veroeffentlichte Version (z. B. ^5.0) umstellen - Composer bricht mit
+# veroeffentlichte Version (z. B. ^5.1.2) umstellen - Composer bricht mit
 # "has higher repository priority" ab. Zum Wechsel auf die Release-Version:
 #   composer config --unset repositories.belegungsplan
-#   composer require tonsinn/belegungsplan-bundle:^5.0
+#   composer require tonsinn/belegungsplan-bundle:^5.1.2
 # bin/remote-uninstall.sh macht die Umstellung wieder rueckgaengig.
 #
 # Fuer laufende Aenderungen nach der Erstinstallation bin/sync-belegungsplan.sh
