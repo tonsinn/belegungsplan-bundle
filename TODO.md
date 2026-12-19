@@ -21,10 +21,10 @@ Entscheidungen und Aufräumarbeiten:
       auf PHP 8.2/8.3 das Bundle nutzen können.
 - [x] Wegwerf-Testinstallationen `~/www/compat-test-53` und `~/www/compat-test-60` auf dem
       Server gelöscht.
-- [x] Demo-Instanz belegungsplan.tonsinn.de bleibt bewusst auf dem Composer-Path-Repo
-      (`dev-main`, Symlink auf `bundles/belegungsplan-bundle`) — so greift `bin/sync-belegungsplan.sh`
-      direkt. Umstellen auf die Packagist-Version ginge mit `bin/remote-uninstall.sh` +
-      `composer require tonsinn/belegungsplan-bundle:^5.1`.
+- [x] Demo-Instanz belegungsplan.tonsinn.de im Dezember 2026 vom Composer-Path-Repo (`dev-main`)
+      auf das Packagist-Release `^5.1.2` umgestellt (`composer config --unset repositories.belegungsplan`
+      + `composer require tonsinn/belegungsplan-bundle:^5.1.2`). `bin/sync-belegungsplan.sh` wirkt
+      seitdem nur nach erneutem `bin/remote-install.sh` auf die Demo.
 - [x] CI-Matrix bewusst nicht umgesetzt; geprüft wird weiterhin manuell über die
       Remote-Testinstallation.
 - [x] Lokale Git-Remote auf SSH umgestellt, keine Anmeldedaten mehr in `.git/config`.

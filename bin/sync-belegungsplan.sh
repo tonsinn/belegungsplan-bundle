@@ -2,7 +2,9 @@
 # Synchronisiert den lokalen Arbeitsstand in die Remote-Testinstallation unter
 # REMOTE_URL (siehe testinstall.env) und aktualisiert dort Autoloader, Cache
 # und Assets. Setzt voraus, dass bin/remote-install.sh bereits einmal gelaufen
-# ist (Path-Repository "belegungsplan" ist eingetragen).
+# ist (Path-Repository "belegungsplan" ist eingetragen). Die Demo laeuft seit
+# 2026-12 auf dem Packagist-Release; dort wirkt der Sync erst nach erneutem
+# bin/remote-install.sh.
 #
 # Aufruf: bin/sync-belegungsplan.sh [--migrate] [--contao-version=5.3|5.7|6.0]
 #   --migrate               zusätzlich contao:migrate ausführen (nach DCA-Änderungen nötig)

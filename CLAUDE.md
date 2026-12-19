@@ -61,6 +61,14 @@ bin/sync-belegungsplan.sh [--migrate]        # push local changes
 bin/remote-uninstall.sh                      # tear down
 ```
 
+**Since 2026-12 the demo runs the published Packagist release** (`tonsinn/belegungsplan-bundle:^5.1.2`,
+installed as a dist package, no path repository). `bin/sync-belegungsplan.sh` therefore does
+**not** reach the demo by default. To test a development state there, run `bin/remote-install.sh`
+again (re-adds the path repo), and switch back afterwards with
+`composer config --unset repositories.belegungsplan && composer require tonsinn/belegungsplan-bundle:^5.1.2`.
+Do not use `bin/remote-uninstall.sh` for that switch: its `composer remove` leaves the demo pages
+with unknown module types.
+
 `bin/remote-install.sh` wires the bundle in as a Composer **path repository**, so
 `vendor/tonsinn/belegungsplan-bundle` becomes a symlink to `bundles/belegungsplan-bundle`.
 Verify that symlink after installing — if the package name in `composer.json` ever stops
